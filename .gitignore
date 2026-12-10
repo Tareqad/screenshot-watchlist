@@ -1,0 +1,22 @@
+# Never commit keys or personal data
+keys.json
+keys.json.*
+watchlist.json
+watchlist.json.*
+watchlist.backup-*.json
+*.bak
+*.tmp
+
+# Build output and local files
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.exe
+*.zip
+*.before-*
+.claude/
+tests/
+NOTES.md
+HANDOFF.md
